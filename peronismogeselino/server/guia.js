@@ -167,7 +167,7 @@ export const SECCIONES = [
         texto:
           "Lo que aparece en «Lo que está pasando». Cada nota lleva título, etiqueta, resumen, cuerpo, imagen y fecha. Puede sumar un video de YouTube (reemplaza a la imagen) y un PDF para descargar (una guía, un folleto).",
         detalle:
-          "La casilla «Destacada» la convierte en la tarjeta grande de la portada. Conviene tener una sola destacada por vez.",
+          "La casilla «Destacada» la convierte en la tarjeta grande de la portada. Conviene tener una sola destacada por vez. El cuerpo acepta texto pegado en Markdown y tiene «Vista previa»; las notas de opinión llevan además autor.",
       },
       {
         nombre: "Causas vivas",

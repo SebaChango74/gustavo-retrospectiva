@@ -6,6 +6,7 @@ process.env.PG_RATE_LIMIT_OFF = "1";
 
 const { openTestDb } = await import("../db.js");
 const { createApp } = await import("../app.js");
+const { cargarNotas } = await import("../notas.js");
 const { hashClave } = await import("../auth.js");
 const { normalizarWhatsapp } = await import("../whatsapp.js");
 
@@ -1201,4 +1202,44 @@ test("video propio: se sube, se sirve por tramos y la nota lo entrega", async ()
     await fetch(`${base}/peronismogeselino/api/public/news/video-trucho`)
   ).json();
   assert.equal(trucha.item.video_file, "", "un enlace externo no se guarda como video");
+});
+
+test("nota de opinión: entra como borrador, no se ve, y al publicarla lleva firma y metadatos", async () => {
+  const slug = "milei-esta-poniendo-en-peligro-la-seguridad-de-nuestro-pais";
+  const pagina = `${base}/peronismogeselino/noticias/${slug}`;
+  const publica = `${base}/peronismogeselino/api/public/news/${slug}`;
+  const { cookie } = await login(ADMIN, { clave: CLAVE_ADMIN });
+
+  assert.equal((await fetch(publica)).status, 404, "en borrador no es pública");
+  assert.ok(!(await (await fetch(pagina)).text()).includes("Milei"), "ni se filtra en la vista previa");
+
+  const { items } = await (
+    await fetch(`${base}/peronismogeselino/api/admin/news`, { headers: { cookie } })
+  ).json();
+  const nota = items.find((n) => n.slug === slug);
+  assert.equal(nota.status, "draft");
+  assert.equal(nota.tag, "Opinión");
+  assert.equal(nota.image, "");
+
+  const guardada = await fetch(`${base}/peronismogeselino/api/admin/news/${nota.id}`, {
+    method: "PUT",
+    headers: { "Content-Type": "application/json", cookie },
+    body: JSON.stringify({ ...nota, publishedAt: nota.published_at, status: "published" }),
+  });
+  assert.equal(guardada.status, 200);
+  const { item } = await (await fetch(publica)).json();
+  assert.equal(item.author, "Gustavo Barrera");
+  assert.equal(item.body, nota.body, "el cuerpo se guarda sin tocar");
+
+  const html = await (await fetch(pagina)).text();
+  assert.ok(html.includes('og:type" content="article"'));
+  assert.ok(html.includes('og:title" content="Milei está poniendo en peligro'));
+  assert.ok(html.includes('name="author" content="Gustavo Barrera"'));
+  assert.ok(html.includes(`rel="canonical" href="${pagina}"`));
+  assert.match(html, /name="description"\s+content="Mientras el Gobierno nacional/);
+
+  // Borrada desde el panel, un nuevo arranque no la resucita.
+  await fetch(`${base}/peronismogeselino/api/admin/news/${nota.id}`, { method: "DELETE", headers: { cookie } });
+  cargarNotas(db);
+  assert.equal((await fetch(publica)).status, 404);
 });

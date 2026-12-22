@@ -1,98 +1,93 @@
 import { Fragment, type ReactNode } from "react";
 import { esLineaEmbed, Publicacion } from "./embeds";
+import { analizarBloques, analizarLinea, type Tramo } from "./markdown";
 
-// Convierte texto plano en párrafos con enlaces. Admite dos formas:
-//   - Enlace con texto:   [Ministerio de Salud](https://...)
-//   - Enlace pelado:      https://...  ó  www...
-// Por seguridad SOLO se permiten http(s) y mailto; cualquier otra cosa se
-// muestra como texto tal cual. Todos los enlaces salen con rel de seguridad y
-// abren en otra pestaña. React escapa el texto, así que no hay riesgo de HTML
-// inyectado.
+// Dibuja el texto de las notas, que se escribe en Markdown (ver markdown.ts).
+// Todo sale como elementos de React: el texto se escapa solo y no hay forma de
+// inyectar HTML. Los enlaces admiten únicamente http(s) y mailto, y abren en
+// otra pestaña con rel de seguridad.
 
-function urlSegura(bruta: string): string | null {
-  const u = bruta.trim();
-  if (/^https?:\/\//i.test(u)) return u;
-  if (/^mailto:/i.test(u)) return u;
-  if (/^www\./i.test(u)) return "https://" + u;
-  return null;
-}
-
-// [texto](url)  |  url pelada (http/https/www)
-const TOKEN =
-  /\[([^\]]+)\]\((https?:\/\/[^\s)]+|mailto:[^\s)]+)\)|(https?:\/\/[^\s]+|www\.[^\s]+)/gi;
-
-// Puntuación que suele quedar pegada al final de una URL pelada y no es parte.
-const COLA = /[.,;:!?)\]}'"]+$/;
-
-function enlacesDe(texto: string): ReactNode[] {
-  const nodos: ReactNode[] = [];
-  let ultimo = 0;
-  let m: RegExpExecArray | null;
-  TOKEN.lastIndex = 0;
-  let k = 0;
-  while ((m = TOKEN.exec(texto))) {
-    if (m.index > ultimo) nodos.push(texto.slice(ultimo, m.index));
-    const [coincidencia, etiqueta, urlEtiqueta, urlPelada] = m;
-    if (etiqueta && urlEtiqueta) {
-      const href = urlSegura(urlEtiqueta);
-      if (href) {
-        nodos.push(
-          <a key={k++} href={href} target="_blank" rel="noopener noreferrer">
-            {etiqueta}
-          </a>,
+function dibujar(tramos: Tramo[]): ReactNode[] {
+  return tramos.map((tramo, i) => {
+    switch (tramo.tipo) {
+      case "texto":
+        return <Fragment key={i}>{tramo.texto}</Fragment>;
+      case "negrita":
+        return <strong key={i}>{dibujar(tramo.hijos)}</strong>;
+      case "cursiva":
+        return <em key={i}>{dibujar(tramo.hijos)}</em>;
+      case "enlace":
+        return (
+          <a key={i} href={tramo.href} target="_blank" rel="noopener noreferrer">
+            {dibujar(tramo.hijos)}
+          </a>
         );
-      } else {
-        nodos.push(coincidencia); // esquema no permitido: se deja literal
-      }
-    } else if (urlPelada) {
-      let visible = urlPelada;
-      let cola = "";
-      const mc = visible.match(COLA);
-      if (mc) {
-        cola = visible.slice(visible.length - mc[0].length);
-        visible = visible.slice(0, visible.length - mc[0].length);
-      }
-      const href = urlSegura(visible);
-      if (href) {
-        nodos.push(
-          <a key={k++} href={href} target="_blank" rel="noopener noreferrer">
-            {visible}
-          </a>,
-        );
-        if (cola) nodos.push(cola);
-      } else {
-        nodos.push(coincidencia);
-      }
     }
-    ultimo = m.index + coincidencia.length;
-  }
-  if (ultimo < texto.length) nodos.push(texto.slice(ultimo));
-  return nodos;
+  });
 }
 
-// Un solo párrafo (o línea) con sus enlaces resueltos.
+// Un solo párrafo (o línea) con sus enlaces, negritas y cursivas resueltos.
 export function TextoConEnlaces({ children }: { children: string }): ReactNode {
-  return <Fragment>{enlacesDe(children ?? "")}</Fragment>;
+  return <Fragment>{dibujar(analizarLinea(children ?? ""))}</Fragment>;
 }
 
-// Cuerpo completo: separa en párrafos por saltos de línea. Un renglón que sea
-// solo una URL de YouTube, Instagram o Twitter/X se muestra como publicación
-// incrustada; el resto, como párrafo de texto con enlaces.
+function Lineas({ lineas }: { lineas: string[] }) {
+  return lineas.map((linea, i) => (
+    <Fragment key={i}>
+      {i > 0 && <br />}
+      <TextoConEnlaces>{linea}</TextoConEnlaces>
+    </Fragment>
+  ));
+}
+
+// Cuerpo completo. Un renglón que sea solo una URL de YouTube, Instagram o
+// Twitter/X se muestra como publicación incrustada; el resto, como texto.
 export function CuerpoRico({ texto, className }: { texto: string; className?: string }) {
-  const lineas = (texto ?? "")
-    .split("\n")
-    .map((p) => p.trim())
-    .filter(Boolean);
   return (
     <div className={className}>
-      {lineas.map((linea, i) => {
-        const embed = esLineaEmbed(linea);
-        if (embed) return <Publicacion key={i} url={linea} />;
-        return (
-          <p key={i}>
-            <TextoConEnlaces>{linea}</TextoConEnlaces>
-          </p>
-        );
+      {analizarBloques(texto).map((bloque, i) => {
+        switch (bloque.tipo) {
+          case "separador":
+            return <hr key={i} />;
+          case "titulo": {
+            const Titulo = bloque.nivel === 2 ? "h2" : "h3";
+            return (
+              <Titulo key={i}>
+                <TextoConEnlaces>{bloque.texto}</TextoConEnlaces>
+              </Titulo>
+            );
+          }
+          case "cita":
+            return (
+              <blockquote key={i}>
+                <Lineas lineas={bloque.lineas} />
+              </blockquote>
+            );
+          case "lista":
+          case "numerada": {
+            const items = bloque.items.map((item, j) => (
+              <li key={j}>
+                <TextoConEnlaces>{item}</TextoConEnlaces>
+              </li>
+            ));
+            return bloque.tipo === "lista" ? (
+              <ul key={i}>{items}</ul>
+            ) : (
+              <ol key={i} start={bloque.desde}>
+                {items}
+              </ol>
+            );
+          }
+          case "parrafo":
+            if (bloque.lineas.length === 1 && esLineaEmbed(bloque.lineas[0])) {
+              return <Publicacion key={i} url={bloque.lineas[0]} />;
+            }
+            return (
+              <p key={i}>
+                <Lineas lineas={bloque.lineas} />
+              </p>
+            );
+        }
       })}
     </div>
   );

@@ -161,14 +161,20 @@ function NewsModule() {
       ]}
       fields={[
         { key: "title", label: "Título", required: true },
-        { key: "tag", label: "Etiqueta", placeholder: "Villa Gesell / Provincia / Comunidad" },
+        { key: "tag", label: "Etiqueta", placeholder: "Villa Gesell / Provincia / Comunidad / Opinión" },
+        {
+          key: "author",
+          label: "Autor (opcional)",
+          placeholder: "Gustavo Barrera",
+          help: "Se muestra como firma debajo de la bajada. Dejalo vacío en las noticias sin firma.",
+        },
         { key: "summary", label: "Resumen", type: "textarea" },
         {
           key: "body",
           label: "Cuerpo (opcional)",
           type: "textarea",
           rich: true,
-          help: "Para un enlace: seleccioná el texto y tocá 🔗, o pegá la dirección (se vuelve clickeable sola).",
+          help: "Podés pegar texto en Markdown: **negrita**, *cursiva*, [texto](https://enlace), ## subtítulo, > cita y listas con guiones. Tocá «Vista previa» para ver cómo queda.",
         },
         { key: "image", label: "Imagen", type: "image", encuadrePorDefecto: ENCUADRE_NOTICIA },
         {
@@ -207,6 +213,7 @@ function NewsModule() {
         video: "",
         attachment: "",
         attachmentName: "",
+        author: "",
         publishedAt: "",
         status: "published",
         featured: false,
@@ -223,6 +230,7 @@ function NewsModule() {
         video: row.video ?? "",
         attachment: row.attachment ?? "",
         attachmentName: row.attachment_name ?? "",
+        author: row.author ?? "",
         publishedAt: toLocalDatetime(row.published_at),
         status: row.status,
         featured: Boolean(row.featured),

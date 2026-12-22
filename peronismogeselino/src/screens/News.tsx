@@ -82,6 +82,7 @@ export default function News() {
         </div>
         <h1>{item.title.toUpperCase()}</h1>
         <p>{item.summary}</p>
+        {item.author && <div className="news-author">Por {item.author}</div>}
         <div className="inner-hero-actions">
           <button className="button button-cream" onClick={share}>
             COMPARTIR NOTICIA <ShareIcon />

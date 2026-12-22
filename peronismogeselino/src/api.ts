@@ -88,6 +88,7 @@ export type NewsItem = {
   gallery?: string[];
   attachment?: string;
   attachment_name?: string;
+  author?: string;
   featured: number;
   published_at: string;
 };

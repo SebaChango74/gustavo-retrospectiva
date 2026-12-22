@@ -114,6 +114,12 @@ tema.
 mostrarla), *publicado* (visible en el portal), *archivado* (fuera de
 circulación pero conservado).
 
+**Cómo se escribe el cuerpo.** Se puede pegar texto en Markdown tal cual:
+`**negrita**`, `*cursiva*`, `[texto](https://enlace)`, `## subtítulo`, `> cita`
+y listas con guiones. Los enlaces abren en otra pestaña. El botón «Vista
+previa» muestra cómo queda antes de guardar. Las notas de opinión llevan además
+el campo **Autor**, que se ve como firma debajo de la bajada.
+
 ### 2.3 Causas vivas
 
 **Qué es.** El corazón del portal. Una causa es un tema importante que se
