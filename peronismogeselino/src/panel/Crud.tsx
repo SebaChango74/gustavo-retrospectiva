@@ -4,6 +4,7 @@ import { ImagePicker } from "./ImagePicker";
 import { GalleryPicker } from "./GalleryPicker";
 import { VideoPicker } from "../videoPropio";
 import { PdfPicker } from "./PdfPicker";
+import { CuerpoRico } from "../richtext";
 
 export type FieldOption = { value: string; label: string };
 
@@ -28,7 +29,7 @@ export type Field = {
   placeholder?: string;
   required?: boolean;
   step?: string;
-  rich?: boolean; // textarea con botón para insertar enlaces
+  rich?: boolean; // textarea en Markdown, con botones de ayuda y vista previa
   /** Solo imágenes: punto del recorte de la tarjeta cuando no se eligió uno. */
   encuadrePorDefecto?: string;
 };
@@ -223,6 +224,7 @@ export function FieldInput({
 }) {
   const type = field.type ?? "text";
   const areaRef = useRef<HTMLTextAreaElement>(null);
+  const [previa, setPrevia] = useState(false);
 
   function insertarEnlace() {
     const texto: string = value ?? "";
@@ -347,8 +349,11 @@ export function FieldInput({
     );
   }
 
+  // Con botones adentro no puede ser un <label>: tocar la ayuda o la vista
+  // previa dispararía el primer botón.
+  const Caja = field.rich ? "div" : "label";
   return (
-    <label className={type === "textarea" || type === "lines" ? "panel-field wide" : "panel-field"}>
+    <Caja className={type === "textarea" || type === "lines" ? "panel-field wide" : "panel-field"}>
       <span>
         {field.label}
         {field.required ? " *" : ""}
@@ -363,15 +368,27 @@ export function FieldInput({
               <button type="button" className="panel-link-btn" onClick={insertarPublicacion}>
                 📎 Insertar publicación
               </button>
+              <button
+                type="button"
+                className="panel-link-btn"
+                aria-pressed={previa}
+                onClick={() => setPrevia(!previa)}
+              >
+                {previa ? "✕ Cerrar vista previa" : "👁 Vista previa"}
+              </button>
             </div>
           )}
           <textarea
             ref={areaRef}
-            rows={4}
+            aria-label={field.label}
+            rows={field.rich ? 12 : 4}
             value={value ?? ""}
             placeholder={field.placeholder}
             onChange={(e) => onChange(e.target.value)}
           />
+          {field.rich && previa && (
+            <CuerpoRico texto={value ?? ""} className="news-article-body panel-preview" />
+          )}
         </>
       )}
       {type === "lines" && (
@@ -415,6 +432,6 @@ export function FieldInput({
         />
       )}
       {field.help && <small>{field.help}</small>}
-    </label>
+    </Caja>
   );
 }

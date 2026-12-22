@@ -110,8 +110,8 @@ export function adminRoutes(db) {
     const info = db
       .prepare(`
         INSERT INTO news (slug, tag, title, summary, body, image, video, video_file, embed,
-          gallery, attachment, attachment_name, featured, status, published_at)
-        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+          gallery, attachment, attachment_name, author, featured, status, published_at)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       `)
       .run(
         slug,
@@ -126,6 +126,7 @@ export function adminRoutes(db) {
         galeriaJson(b.gallery),
         adjuntoUrl(b.attachment),
         str(b.attachmentName, 200),
+        str(b.author, 120),
         b.featured ? 1 : 0,
         oneOf(b.status, ["draft", "published", "archived"], "draft"),
         str(b.publishedAt, 40) || new Date().toISOString(),
@@ -144,7 +145,7 @@ export function adminRoutes(db) {
     db.prepare(`
       UPDATE news SET tag = ?, title = ?, summary = ?, body = ?, image = ?, video = ?,
         video_file = ?, embed = ?, gallery = ?, attachment = ?, attachment_name = ?,
-        featured = ?, status = ?, published_at = ?, updated_at = datetime('now')
+        author = ?, featured = ?, status = ?, published_at = ?, updated_at = datetime('now')
       WHERE id = ?
     `).run(
       str(b.tag, 60) || "Villa Gesell",
@@ -158,6 +159,7 @@ export function adminRoutes(db) {
       galeriaJson(b.gallery),
       adjuntoUrl(b.attachment),
       str(b.attachmentName, 200),
+      str(b.author, 120),
       b.featured ? 1 : 0,
       oneOf(b.status, ["draft", "published", "archived"], "draft"),
       str(b.publishedAt, 40) || new Date().toISOString(),

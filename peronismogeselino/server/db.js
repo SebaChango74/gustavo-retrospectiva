@@ -4,6 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { MIGRATIONS } from "./migrations.js";
 import { seed } from "./seed.js";
+import { cargarNotas } from "./notas.js";
 import { scheduleBackups } from "./backup.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -22,6 +23,7 @@ export function getDb() {
   db.exec("PRAGMA foreign_keys = ON;");
   migrate(db);
   seed(db);
+  cargarNotas(db);
   if (process.env.PG_BACKUPS !== "0") scheduleBackups(db, DB_FILE);
   return db;
 }
@@ -70,5 +72,6 @@ export function openTestDb() {
   testDb.exec("PRAGMA foreign_keys = ON;");
   migrate(testDb);
   seed(testDb);
+  cargarNotas(testDb);
   return testDb;
 }

@@ -438,3 +438,12 @@ MIGRATIONS.push({
     ALTER TABLE causes ADD COLUMN video_file TEXT NOT NULL DEFAULT '';
   `,
 });
+
+MIGRATIONS.push({
+  name: "013_autor_noticias",
+  sql: `
+    -- Firma de la nota. Las de opinión llevan autor; vacío = sin firma, como
+    -- se vieron siempre las noticias anteriores.
+    ALTER TABLE news ADD COLUMN author TEXT NOT NULL DEFAULT '';
+  `,
+});

@@ -16,7 +16,9 @@ function escapar(texto) {
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
+    .replace(/"/g, "&quot;")
+    // «$» es especial en String.replace: un título con «US$1» rompía la etiqueta.
+    .replace(/\$/g, "&#36;");
 }
 
 /** La dirección absoluta de la imagen, sin el encuadre (#e=…). */
@@ -36,11 +38,17 @@ function contenidoDe(db, ruta) {
   if (noticia) {
     const fila = db
       .prepare(
-        "SELECT title, summary, image, video FROM news WHERE slug = ? AND status = 'published' AND pending = 0",
+        "SELECT title, summary, image, video, author, tag, published_at FROM news WHERE slug = ? AND status = 'published' AND pending = 0",
       )
       .get(noticia[1]);
     if (!fila) return null;
-    return { titulo: fila.title, descripcion: fila.summary, imagen: fila.image, video: fila.video };
+    return {
+      titulo: fila.title,
+      descripcion: fila.summary,
+      imagen: fila.image,
+      video: fila.video,
+      articulo: { autor: fila.author, seccion: fila.tag, fecha: fila.published_at },
+    };
   }
 
   const causa = /^\/(?:peronismogeselino\/)?causas\/([a-z0-9-]+)\/?$/.exec(ruta);
@@ -111,7 +119,25 @@ export function conVistaPrevia(db, plantilla, ruta, origen) {
       .replace(/(<meta property="og:image:height" content=")[^"]*(")/, `$1${medidas.alto}$2`);
   };
 
+  // Datos propios de una nota: quién la firma, cuándo salió y su dirección
+  // canónica, para buscadores y redes.
+  const extra = [`<link rel="canonical" href="${escapar(url)}" />`];
+  if (dato.articulo) {
+    const { autor, seccion, fecha } = dato.articulo;
+    // El panel guarda la hora de Villa Gesell sin huso; las redes lo necesitan.
+    const cuando = /T\d{2}:\d{2}$/.test(fecha ?? "") ? `${fecha}:00-03:00` : fecha;
+    if (cuando) extra.push(`<meta property="article:published_time" content="${escapar(cuando)}" />`);
+    if (seccion) extra.push(`<meta property="article:section" content="${escapar(seccion)}" />`);
+    if (autor) {
+      extra.push(`<meta name="author" content="${escapar(autor)}" />`);
+      extra.push(`<meta property="article:author" content="${escapar(autor)}" />`);
+    }
+  }
+
   return conMedidas(plantilla
+    .replace("</head>", `  ${extra.join("\n    ")}\n  </head>`)
+    .replace(/(<meta property="og:type" content=")[^"]*(")/, `$1${dato.articulo ? "article" : "website"}$2`)
+    .replace(/(<meta\s+name="description"\s+content=")[^"]*(")/, `$1${descripcion}$2`)
     .replace(/<title>[^<]*<\/title>/, `<title>${titulo} — Peronismo Geselino</title>`)
     .replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${titulo}$2`)
     .replace(/(<meta property="og:description"\s+content=")[^"]*(")/, `$1${descripcion}$2`)
