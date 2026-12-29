@@ -6,10 +6,13 @@ orden; al final está el checklist rápido.
 
 ---
 
-## 0. Estado actual (a septiembre 2026)
+## 0. Estado actual (a diciembre 2026)
 
-- **Activos:** 2014, 2015, 2016 (10), 2017 (9), 2018 (10). **Sigue 2019.**
-- El resto de los años existen como *placeholders* bloqueados en `yearsData`.
+- **Todos los años están activos**, de 2014 a 2026 (`renderAll(13)`). Los hitos de
+  2022 a 2026 y sus notas de origen están en `FUENTES_2022-2026.md`.
+- El segundo archivo de foto de un hito lleva `b` (ej.: `2022-01b.jpg`).
+- No se publica la foto ni la ubicación de la Casa Abierta y la Casa de Abrigo:
+  alojan a personas en situación de protección.
 - La web es el `index.html` de la raíz del repo (estático), servido por
   `peronismogeselino/server` y desplegado por Railway al hacer **push a `main`**
   (auto-deploy).
