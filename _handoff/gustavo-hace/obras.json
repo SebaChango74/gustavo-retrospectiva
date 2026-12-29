@@ -1,5 +1,24 @@
 [
  {
+  "id": "ramblamuelle",
+  "nombre": "Rambla del 124 al Muelle",
+  "lugar": "Costa, Paseo 124 al Muelle de Pescadores",
+  "paseo": 127,
+  "avenida": 0,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2015-5",
+    "año": 2015,
+    "fase": "terminada",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/7181/x.html",
+    "nota": "Ampliación terminada con mirador en el Paseo 126",
+    "foto": "_handoff/gustavo-hace/fotos/rambla-muelle-2015.jpg"
+   }
+  ]
+ },
+ {
   "id": "rambla",
   "nombre": "Rambla del 124 al 116",
   "lugar": "Costa, paseos 124 a 116",
@@ -33,8 +52,8 @@
     "fase": "inicio",
     "participantes": "Municipio y empresa contratista",
     "fuente": "https://www.gesell.gob.ar/novedad/28528/se-firm-el-acta-de-inicio-de-obra-por-la-pavimentaci-n-de-av-circunvalaci-n.html",
-    "nota": "Primer tramo, Av. Buenos Aires a Paseo 113. La foto de la ficha es de una firma en oficina: falta foto de la calle",
-    "foto": null,
+    "nota": "Acta de inicio 20/12/2016, trabajos en calle desde el 13/01/2017. Primer tramo, Av. Buenos Aires a Paseo 113. Foto de la nota municipal 29055 (2017)",
+    "foto": "_handoff/gustavo-hace/fotos/circunvalacion-2017.jpg",
     "titulo_ficha": "Primera etapa de la pavimentación de Circunvalación"
    },
    {
@@ -88,12 +107,21 @@
   "ubicacion": "exacta",
   "hitos": [
    {
+    "ficha": null,
+    "año": 2019,
+    "fase": "inicio",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/35174/x.html",
+    "nota": "Sin ficha en la web",
+    "foto": "_handoff/gustavo-hace/fotos/hospital-inicio-2019.jpg"
+   },
+   {
     "ficha": "2019-3",
     "año": 2019,
     "fase": "avance",
     "participantes": null,
-    "fuente": "https://infomiba.com.ar/nota/37321/continua-la-construccion-del-nuevo-hospital-de-villa-gesell/",
-    "nota": "Estructura de hormigón terminada. Faltan participantes",
+    "fuente": "https://www.gesell.gob.ar/novedad/35652/x.html",
+    "nota": "Estructura de hormigón terminada el 08/10/2019",
     "foto": "fotos/timeline/2019-03.jpg",
     "titulo_ficha": "El nuevo Hospital ya es estructura"
    }
@@ -101,21 +129,30 @@
  },
  {
   "id": "oncologia",
-  "nombre": "Sala de Oncología del Hospital Illia",
-  "lugar": "Av. 8 y Paseo 124",
-  "paseo": 124,
-  "avenida": 8,
+  "nombre": "Sala de Oncología",
+  "lugar": "Centro de Salud Norte, Av. 26 y Paseo 106",
+  "paseo": 106,
+  "avenida": 26,
   "ubicacion": "exacta",
   "hitos": [
    {
     "ficha": "2017-2",
     "año": 2017,
     "fase": "inicio",
-    "participantes": "Municipio",
-    "fuente": null,
-    "nota": "La ficha documenta el inicio de las reformas, no la apertura",
+    "participantes": "Municipio y Rotary Club",
+    "fuente": "https://www.gesell.gob.ar/novedad/30789/x.html",
+    "nota": "OJO: la ficha 2017-2 dice Hospital Municipal; la nota municipal y su foto son del Centro de Salud Norte",
     "foto": "fotos/timeline/2017-02.jpg",
     "titulo_ficha": "Nueva Sala de Oncología en el Hospital"
+   },
+   {
+    "ficha": null,
+    "año": 2018,
+    "fase": "inauguracion",
+    "participantes": "Rotary Club y Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/32989/x.html",
+    "nota": "Sin ficha en la web",
+    "foto": "_handoff/gustavo-hace/fotos/oncologia-2018.jpg"
    }
   ]
  },
@@ -152,9 +189,9 @@
     "año": 2019,
     "fase": "avance",
     "participantes": "Municipio",
-    "fuente": "http://www.gesell.gob.ar/novedad/35643/acciones-de-gobierno.html",
-    "nota": "La foto de la ficha es de luminarias: falta foto de la plaza",
-    "foto": null,
+    "fuente": "https://www.gesell.gob.ar/novedad/35726/x.html",
+    "nota": "En construcción en octubre de 2019. Falta documentar la apertura",
+    "foto": "_handoff/gustavo-hace/fotos/plaza139-2019.jpg",
     "titulo_ficha": "Luminarias LED y nuevos espacios públicos"
    }
   ]
@@ -228,6 +265,15 @@
   "ubicacion": "exacta",
   "hitos": [
    {
+    "ficha": null,
+    "año": 2019,
+    "fase": "inauguracion",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/35545/x.html",
+    "nota": "Primera etapa del Centro de Salud Sur. Sin ficha en la web",
+    "foto": "_handoff/gustavo-hace/fotos/saludsur-2019.jpg"
+   },
+   {
     "ficha": "2021-1",
     "año": 2021,
     "fase": "inauguracion",
@@ -298,6 +344,15 @@
   "ubicacion": "exacta",
   "hitos": [
    {
+    "ficha": null,
+    "año": 2019,
+    "fase": "inauguracion",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/35491/x.html",
+    "nota": "Edificio de la primera técnica pública. Sin ficha en la web",
+    "foto": "_handoff/gustavo-hace/fotos/tecnica-2019.jpg"
+   },
+   {
     "ficha": "2021-10",
     "año": 2021,
     "fase": "avance",
@@ -312,7 +367,7 @@
  {
   "id": "secundaria3",
   "nombre": "Edificio de la Secundaria 3",
-  "lugar": "Antonio Vázquez y Del Plata",
+  "lugar": "Mar Azul, Antonio Vázquez y Del Plata",
   "paseo": null,
   "avenida": null,
   "ubicacion": "exacta",
@@ -321,9 +376,9 @@
     "ficha": "2017-6",
     "año": 2017,
     "fase": "avance",
-    "participantes": null,
+    "participantes": "Municipio",
     "fuente": "https://www.gesell.gob.ar/novedad/30725/avanza-la-obra-para-que-la-secundaria-3-tenga-edificio-propio.html",
-    "nota": "Obra reactivada. Confirmar localidad y quién la ejecutó",
+    "nota": "Refuncionalización del edificio del CIC, licitación municipal 01/17",
     "foto": "fotos/timeline/2017-06.jpg",
     "titulo_ficha": "Se reactiva la construcción de dos edificios escolares"
    }
@@ -362,9 +417,9 @@
     "año": 2021,
     "fase": "avance",
     "participantes": "Municipio y ENOHSA (obra en La Carmencita)",
-    "fuente": null,
-    "nota": "La foto de la ficha es de una presentación: falta foto de obra",
-    "foto": null,
+    "fuente": "https://www.gesell.gob.ar/novedad/40253/x.html",
+    "nota": "La Carmencita, 16 km de red con ENOHSA",
+    "foto": "_handoff/gustavo-hace/fotos/cloacas-carmencita-2021.jpg",
     "titulo_ficha": "Cloacas: del 67% al 93% de la ciudad"
    }
   ]
@@ -440,11 +495,11 @@
    {
     "ficha": "2018-5",
     "año": 2018,
-    "fase": "terminada",
+    "fase": "avance",
     "participantes": "Municipio",
-    "fuente": null,
-    "nota": "La foto de la ficha es un afiche: falta foto de la pista",
-    "foto": null,
+    "fuente": "https://www.gesell.gob.ar/novedad/33993/x.html",
+    "nota": "Reparación de pista y ensanche de banquina, noviembre de 2018",
+    "foto": "_handoff/gustavo-hace/fotos/aeropuerto-pista-2018.jpg",
     "titulo_ficha": "Villa Gesell recupera los vuelos comerciales"
    }
   ]
@@ -466,6 +521,15 @@
     "nota": "Confirmar tramo. Foto en fotos/galeria/2015/2015-04-bacheo-veredas.jpg",
     "foto": "fotos/galeria/2015/2015-04-bacheo-veredas.jpg",
     "titulo_ficha": "Avenida 3, bacheo y veredas"
+   },
+   {
+    "ficha": null,
+    "año": 2021,
+    "fase": "terminada",
+    "participantes": "Provincia y Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/41227/x.html",
+    "nota": "Reasfaltado de Av. Buenos Aires al Paseo 152. Sin ficha en la web",
+    "foto": "_handoff/gustavo-hace/fotos/avenida3-2021.jpg"
    }
   ]
  },
