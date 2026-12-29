@@ -24,3 +24,9 @@ Construcción: lunes 4 y martes 5 de enero de 2027. Nada de esto está publicado
   Apagado hasta que la persona apruebe difundir la dirección.
 - **Pruebas:** en este entorno hay Chromium con tamaños de teléfono; un iPhone y
   un Android reales los tiene que probar una persona.
+- **Sendero:** `sendero-2020/` tiene las 6 fotos de la nota municipal 38470, sin
+  epígrafes. La 5 y la 6 muestran un sendero en el bosque, pero la nota no dice si
+  es el de Las Gaviotas – Mar Azul o el circuito de 800 m de Mar de las Pampas.
+  No usarlas como foto del lugar hasta que la persona lo confirme.
+- **Publicar:** la persona aprobó el 29/12/2026 subir la prueba a la web en vivo,
+  en `/gustavohace/` y sin enlace en portada, una vez probada.
