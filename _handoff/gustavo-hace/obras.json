@@ -1,0 +1,491 @@
+[
+ {
+  "id": "rambla",
+  "nombre": "Rambla del 124 al 116",
+  "lugar": "Costa, paseos 124 a 116",
+  "paseo": 120,
+  "avenida": 0,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2016-5",
+    "año": 2016,
+    "fase": "inicio",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/28408/comenzo-la-construccion-del-nuevo-tramo-de-la-rambla.html",
+    "nota": null,
+    "foto": "fotos/timeline/2016-05.jpg",
+    "titulo_ficha": "Comienza el nuevo tramo de la Rambla"
+   }
+  ]
+ },
+ {
+  "id": "circunvalacion",
+  "nombre": "Avenida Circunvalación",
+  "lugar": "De Av. Buenos Aires al Paseo 139",
+  "paseo": 126,
+  "avenida": 22,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2016-4",
+    "año": 2016,
+    "fase": "inicio",
+    "participantes": "Municipio y empresa contratista",
+    "fuente": "https://www.gesell.gob.ar/novedad/28528/se-firm-el-acta-de-inicio-de-obra-por-la-pavimentaci-n-de-av-circunvalaci-n.html",
+    "nota": "Primer tramo, Av. Buenos Aires a Paseo 113. La foto de la ficha es de una firma en oficina: falta foto de la calle",
+    "foto": null,
+    "titulo_ficha": "Primera etapa de la pavimentación de Circunvalación"
+   },
+   {
+    "ficha": "2021-5",
+    "año": 2021,
+    "fase": "avance",
+    "participantes": "Municipio, con apoyo de la Provincia",
+    "fuente": null,
+    "nota": "Tramo 113 a 139",
+    "foto": "fotos/timeline/2021-05.jpg",
+    "titulo_ficha": "Avanza el asfalto de Circunvalación"
+   }
+  ]
+ },
+ {
+  "id": "jardin907",
+  "nombre": "Jardín 907 René Favaloro",
+  "lugar": "Paseo 100 y Circunvalación",
+  "paseo": 100,
+  "avenida": 22,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2016-8",
+    "año": 2016,
+    "fase": "terminada",
+    "participantes": "Municipio",
+    "fuente": null,
+    "nota": "Confirmar si hubo aporte provincial o nacional",
+    "foto": "fotos/timeline/2016-08.jpg",
+    "titulo_ficha": "Se concluye la obra del Jardín 907"
+   },
+   {
+    "ficha": "2017-5",
+    "año": 2017,
+    "fase": "inauguracion",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/42134/el-jard-n-de-infantes-907-de-villa-gesell-cumplio-13-a-os.html",
+    "nota": null,
+    "foto": "fotos/timeline/2017-05.jpg",
+    "titulo_ficha": "Inauguramos el Jardín 907 René Favaloro"
+   }
+  ]
+ },
+ {
+  "id": "hospital",
+  "nombre": "Nuevo Hospital Municipal",
+  "lugar": "Paseo 109 y Circunvalación",
+  "paseo": 109,
+  "avenida": 22,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2019-3",
+    "año": 2019,
+    "fase": "avance",
+    "participantes": null,
+    "fuente": "https://infomiba.com.ar/nota/37321/continua-la-construccion-del-nuevo-hospital-de-villa-gesell/",
+    "nota": "Estructura de hormigón terminada. Faltan participantes",
+    "foto": "fotos/timeline/2019-03.jpg",
+    "titulo_ficha": "El nuevo Hospital ya es estructura"
+   }
+  ]
+ },
+ {
+  "id": "oncologia",
+  "nombre": "Sala de Oncología del Hospital Illia",
+  "lugar": "Av. 8 y Paseo 124",
+  "paseo": 124,
+  "avenida": 8,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2017-2",
+    "año": 2017,
+    "fase": "inicio",
+    "participantes": "Municipio",
+    "fuente": null,
+    "nota": "La ficha documenta el inicio de las reformas, no la apertura",
+    "foto": "fotos/timeline/2017-02.jpg",
+    "titulo_ficha": "Nueva Sala de Oncología en el Hospital"
+   }
+  ]
+ },
+ {
+  "id": "teatro",
+  "nombre": "Teatro Municipal, ex Cine Atlas",
+  "lugar": "Paseo 108 entre 3 y 4",
+  "paseo": 108,
+  "avenida": 3.5,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2019-1",
+    "año": 2019,
+    "fase": "inauguracion",
+    "participantes": "Municipio",
+    "fuente": "https://telegrafo.com.ar/noticias/31586-el-excine-atlas-reabre-sus-puertas-convertido-en-un-teatro-municipal",
+    "nota": null,
+    "foto": "fotos/timeline/2019-01.jpg",
+    "titulo_ficha": "Inauguramos el Teatro Municipal"
+   }
+  ]
+ },
+ {
+  "id": "plaza139",
+  "nombre": "Plaza de 139 y 14",
+  "lugar": "Paseo 139 y Avenida 14",
+  "paseo": 139,
+  "avenida": 14,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2019-10",
+    "año": 2019,
+    "fase": "avance",
+    "participantes": "Municipio",
+    "fuente": "http://www.gesell.gob.ar/novedad/35643/acciones-de-gobierno.html",
+    "nota": "La foto de la ficha es de luminarias: falta foto de la plaza",
+    "foto": null,
+    "titulo_ficha": "Luminarias LED y nuevos espacios públicos"
+   }
+  ]
+ },
+ {
+  "id": "led",
+  "nombre": "Luminarias LED del sur",
+  "lugar": "Localidades del sur",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "orientativa",
+  "hitos": [
+   {
+    "ficha": "2019-10",
+    "año": 2019,
+    "fase": "avance",
+    "participantes": "Municipio",
+    "fuente": null,
+    "nota": "Confirmar calle de la foto",
+    "foto": "fotos/timeline/2019-10.jpg",
+    "titulo_ficha": "Luminarias LED y nuevos espacios públicos"
+   }
+  ]
+ },
+ {
+  "id": "asfalto119",
+  "nombre": "Asfalto del Paseo 119",
+  "lugar": "Del Boulevard a la Escuela 4",
+  "paseo": 119,
+  "avenida": 20,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2020-7",
+    "año": 2020,
+    "fase": "avance",
+    "participantes": "Municipio y Ministerio de Desarrollo Social de la Provincia, en partes iguales",
+    "fuente": null,
+    "nota": null,
+    "foto": "fotos/timeline/2020-07.jpg",
+    "titulo_ficha": "Asfalto del Paseo 119 hasta la Escuela 4"
+   }
+  ]
+ },
+ {
+  "id": "aerobica",
+  "nombre": "Plaza aeróbica Karen Páez",
+  "lugar": "Circunvalación y Paseo 101",
+  "paseo": 101,
+  "avenida": 22,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2020-10",
+    "año": 2020,
+    "fase": "inauguracion",
+    "participantes": "Municipio",
+    "fuente": null,
+    "nota": null,
+    "foto": "fotos/timeline/2020-10.jpg",
+    "titulo_ficha": "Primera plaza aeróbica"
+   }
+  ]
+ },
+ {
+  "id": "polosur",
+  "nombre": "Polo Sanitario del Sur",
+  "lugar": "Paseo 139 y Avenida 15",
+  "paseo": 139,
+  "avenida": 15,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2021-1",
+    "año": 2021,
+    "fase": "inauguracion",
+    "participantes": "Nación, Provincia y Municipio",
+    "fuente": null,
+    "nota": "Hospital Modular",
+    "foto": "fotos/timeline/2021-01.jpg",
+    "titulo_ficha": "Inauguramos el Hospital Modular"
+   },
+   {
+    "ficha": "2021-2",
+    "año": 2021,
+    "fase": "inauguracion",
+    "participantes": "Municipio y Ministerio de Salud de la Provincia",
+    "fuente": "https://telegrafo.com.ar/noticias/42990-proyectan-inaugurar-el-centro-de-salud-sur-de-villa-gesell-en-una-semana",
+    "nota": "Ampliación del Centro de Salud Sur",
+    "foto": "fotos/timeline/2021-02.jpg",
+    "titulo_ficha": "Ampliamos el Centro de Salud Sur"
+   }
+  ]
+ },
+ {
+  "id": "saludoeste",
+  "nombre": "Centro de Salud Oeste",
+  "lugar": "Paseo 115 y Avenida 30, Monte Rincón",
+  "paseo": 115,
+  "avenida": 30,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2021-3",
+    "año": 2021,
+    "fase": "inauguracion",
+    "participantes": "Provincia y Municipio",
+    "fuente": "https://gba.gob.ar/comunicacion_publica/gacetillas/se_inaugur%C3%B3_el_centro_de_salud_oeste_en_monte_rinc%C3%B3n",
+    "nota": null,
+    "foto": "fotos/timeline/2021-03.jpg",
+    "titulo_ficha": "Abrimos el Centro de Salud Oeste"
+   }
+  ]
+ },
+ {
+  "id": "cultura",
+  "nombre": "Casa de la Cultura",
+  "lugar": "Avenida 3 y Paseo 140",
+  "paseo": 140,
+  "avenida": 3,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2021-11",
+    "año": 2021,
+    "fase": "inauguracion",
+    "participantes": "Municipio",
+    "fuente": null,
+    "nota": null,
+    "foto": "fotos/timeline/2021-11.jpg",
+    "titulo_ficha": "Nueva Casa de la Cultura"
+   }
+  ]
+ },
+ {
+  "id": "tecnica",
+  "nombre": "Escuela Técnica Héroes de Malvinas",
+  "lugar": "Paseo 140 y Avenida 13",
+  "paseo": 140,
+  "avenida": 13,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2021-10",
+    "año": 2021,
+    "fase": "avance",
+    "participantes": null,
+    "fuente": "https://telegrafo.com.ar/noticias/42636-villa-gesell-ya-tiene-escuela-tecnica-necesitamos-cambiar-la-matriz-productiva",
+    "nota": "Ampliación. Faltan participantes",
+    "foto": "fotos/timeline/2021-10.jpg",
+    "titulo_ficha": "Ampliamos la Escuela Técnica"
+   }
+  ]
+ },
+ {
+  "id": "secundaria3",
+  "nombre": "Edificio de la Secundaria 3",
+  "lugar": "Antonio Vázquez y Del Plata",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": "2017-6",
+    "año": 2017,
+    "fase": "avance",
+    "participantes": null,
+    "fuente": "https://www.gesell.gob.ar/novedad/30725/avanza-la-obra-para-que-la-secundaria-3-tenga-edificio-propio.html",
+    "nota": "Obra reactivada. Confirmar localidad y quién la ejecutó",
+    "foto": "fotos/timeline/2017-06.jpg",
+    "titulo_ficha": "Se reactiva la construcción de dos edificios escolares"
+   }
+  ]
+ },
+ {
+  "id": "cloacas",
+  "nombre": "Red cloacal",
+  "lugar": "Distintos barrios",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "orientativa",
+  "hitos": [
+   {
+    "ficha": "2017-8",
+    "año": 2017,
+    "fase": "avance",
+    "participantes": "Municipio",
+    "fuente": null,
+    "nota": "Confirmar calle de la foto",
+    "foto": "fotos/timeline/2017-08.jpg",
+    "titulo_ficha": "Diez kilómetros de nueva red cloacal"
+   },
+   {
+    "ficha": "2018-6",
+    "año": 2018,
+    "fase": "avance",
+    "participantes": "Municipio",
+    "fuente": null,
+    "nota": "Confirmar calle de la foto",
+    "foto": "fotos/timeline/2018-06.jpg",
+    "titulo_ficha": "Seguimos extendiendo la red cloacal"
+   },
+   {
+    "ficha": "2021-6",
+    "año": 2021,
+    "fase": "avance",
+    "participantes": "Municipio y ENOHSA (obra en La Carmencita)",
+    "fuente": null,
+    "nota": "La foto de la ficha es de una presentación: falta foto de obra",
+    "foto": null,
+    "titulo_ficha": "Cloacas: del 67% al 93% de la ciudad"
+   }
+  ]
+ },
+ {
+  "id": "techos",
+  "nombre": "Escuelas a la Obra",
+  "lugar": "Escuela Media y Primaria 3",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "orientativa",
+  "hitos": [
+   {
+    "ficha": "2020-8",
+    "año": 2020,
+    "fase": "avance",
+    "participantes": "Provincia y Municipio",
+    "fuente": null,
+    "nota": "Confirmar de qué escuela es la foto",
+    "foto": "fotos/timeline/2020-08.jpg",
+    "titulo_ficha": "Escuelas a la Obra"
+   }
+  ]
+ },
+ {
+  "id": "residuos",
+  "nombre": "Planta de residuos",
+  "lugar": "Ruta 11, cerca del acceso",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "orientativa",
+  "hitos": [
+   {
+    "ficha": "2016-6",
+    "año": 2016,
+    "fase": "avance",
+    "participantes": "Municipio y cooperativa Reciclando Conciencia",
+    "fuente": "https://www.gesell.gob.ar/novedad/28317/recuperaci-n-de-la-planta-de-residuos-s-lidos-urbanos.html",
+    "nota": null,
+    "foto": "fotos/timeline/2016-06.jpg",
+    "titulo_ficha": "Verde Gesell y la Planta de Residuos"
+   }
+  ]
+ },
+ {
+  "id": "agua",
+  "nombre": "Red de agua para los lotes Procrear",
+  "lugar": "Zona del Club de Golf",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "orientativa",
+  "hitos": [
+   {
+    "ficha": "2016-7",
+    "año": 2016,
+    "fase": "terminada",
+    "participantes": "Municipio y programa nacional PRO.CRE.AR",
+    "fuente": null,
+    "nota": "Confirmar ubicación",
+    "foto": "fotos/timeline/2016-07.jpg",
+    "titulo_ficha": "Lotes con Servicios: red de agua para el PRO.CRE.AR"
+   }
+  ]
+ },
+ {
+  "id": "aeropuerto",
+  "nombre": "Pista del aeropuerto",
+  "lugar": "Aeropuerto, al oeste de la ciudad",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "orientativa",
+  "hitos": [
+   {
+    "ficha": "2018-5",
+    "año": 2018,
+    "fase": "terminada",
+    "participantes": "Municipio",
+    "fuente": null,
+    "nota": "La foto de la ficha es un afiche: falta foto de la pista",
+    "foto": null,
+    "titulo_ficha": "Villa Gesell recupera los vuelos comerciales"
+   }
+  ]
+ },
+ {
+  "id": "avenida3",
+  "nombre": "Avenida 3, bacheo y veredas",
+  "lugar": "Avenida 3",
+  "paseo": null,
+  "avenida": 3,
+  "ubicacion": "orientativa",
+  "hitos": [
+   {
+    "ficha": "2015-4",
+    "año": 2015,
+    "fase": "avance",
+    "participantes": "Municipio",
+    "fuente": null,
+    "nota": "Confirmar tramo. Foto en fotos/galeria/2015/2015-04-bacheo-veredas.jpg",
+    "foto": "fotos/galeria/2015/2015-04-bacheo-veredas.jpg",
+    "titulo_ficha": "Avenida 3, bacheo y veredas"
+   }
+  ]
+ },
+ {
+  "id": "sendero",
+  "nombre": "Sendero Las Gaviotas – Mar Azul",
+  "lugar": "Bosque entre las dos localidades",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "exacta",
+  "hitos": [
+   {
+    "ficha": null,
+    "año": 2020,
+    "fase": "avance",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/38470/avance-en-las-obras-de-embellecimiento-en-las-localidades-del-sur.html",
+    "nota": "Año 2020. Sin ficha propia en la línea de tiempo. El circuito de 800 m es de Mar de las Pampas. La nota tiene 6 fotos",
+    "foto": null
+   }
+  ]
+ }
+]

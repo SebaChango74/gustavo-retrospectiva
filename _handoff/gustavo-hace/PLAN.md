@@ -1,0 +1,26 @@
+# GUSTAVO HACE!!! ¿Vos qué harías ahora? — notas para construir
+
+Construcción: lunes 4 y martes 5 de enero de 2027. Nada de esto está publicado.
+
+- **Demo base:** está completa en el pedido original del chat del proyecto (bloque
+  HTML, termina en FIN GESELL). Primer paso del lunes: guardarla acá como
+  `demo-original.html` y partir de ella. Cambiar HIZO por HACE en todos lados.
+- **Ruta:** `/gustavohace/` (carpeta en la raíz; la sirve `express.static`).
+  `noindex`, sin enlaces desde la portada. No tocar `index.html` ni `apulso/`.
+- **CSP:** `script-src 'self'`. El `<script>` y los `onclick` en línea de la demo
+  NO corren en el sitio: pasar a `juego.js` y a eventos delegados con `data-`.
+- **iPhone:** Safari 15 no tiene `ctx.roundRect`; agregar respaldo.
+- **Tipografías:** ya están en `gustavohace/fuentes/` con sus licencias OFL.
+- **Obras:** `obras.json` (22 lugares). `paseo`/`avenida` ubican el dibujo.
+  Fases: inicio, avance, terminada, inauguracion. Los textos completos salen de
+  `yearsData` en `index.html`; generar los datos con un script que rechace todo
+  capítulo posterior al `renderAll(N)` vigente (hoy 2014 a 2021).
+- **Geografía:** avenidas paralelas al mar (1 en la costa, Boulevard cerca de la
+  14, Circunvalación más al oeste, Monte Rincón cerca de la 30). Paseos del 100
+  hacia el sur. Muelle en 129 (confirmar). Las obras en 139/140 quedan muy
+  juntas: separar los pines y unirlos con una línea a su lugar.
+- **Propuestas:** siempre en verde, con halo punteado y rótulo «Tu propuesta».
+- **Relevo por WhatsApp:** partida en el `#` de la dirección, sin servidor.
+  Apagado hasta que la persona apruebe difundir la dirección.
+- **Pruebas:** en este entorno hay Chromium con tamaños de teléfono; un iPhone y
+  un Android reales los tiene que probar una persona.
