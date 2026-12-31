@@ -15,7 +15,22 @@
     "fuente": "https://www.gesell.gob.ar/novedad/7181/x.html",
     "nota": "Ampliación terminada con mirador en el Paseo 126",
     "foto": "_handoff/gustavo-hace/fotos/rambla-muelle-2015.jpg"
+   },
+   {
+    "ficha": "2026-11",
+    "año": 2026,
+    "fase": "avance",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/51388/x.html",
+    "nota": "Luminarias y camino accesible junto al Muelle",
+    "foto": "fotos/timeline/2026-11.jpg",
+    "titulo_ficha": "Una costa más accesible"
    }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   -304,
+   1715
   ]
  },
  {
@@ -36,6 +51,11 @@
     "foto": "fotos/timeline/2016-05.jpg",
     "titulo_ficha": "Comienza el nuevo tramo de la Rambla"
    }
+  ],
+  "xy_origen": "cerca (42 m)",
+  "xy": [
+   -24,
+   1182
   ]
  },
  {
@@ -65,6 +85,16 @@
     "nota": "Tramo 113 a 139",
     "foto": "fotos/timeline/2021-05.jpg",
     "titulo_ficha": "Avanza el asfalto de Circunvalación"
+   },
+   {
+    "ficha": "2023-3",
+    "año": 2023,
+    "fase": "terminada",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/43660/x.html",
+    "nota": "Tercera y última etapa",
+    "foto": "fotos/timeline/2023-03.jpg",
+    "titulo_ficha": "Circunvalación, pavimentada de punta a punta"
    }
   ]
  },
@@ -96,6 +126,11 @@
     "foto": "fotos/timeline/2017-05.jpg",
     "titulo_ficha": "Inauguramos el Jardín 907 René Favaloro"
    }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   124,
+   -2202
   ]
  },
  {
@@ -124,7 +159,32 @@
     "nota": "Estructura de hormigón terminada el 08/10/2019",
     "foto": "fotos/timeline/2019-03.jpg",
     "titulo_ficha": "El nuevo Hospital ya es estructura"
+   },
+   {
+    "ficha": "2025-8",
+    "año": 2025,
+    "fase": "licitacion",
+    "participantes": "Provincia de Buenos Aires",
+    "fuente": "https://www.gesell.gob.ar/novedad/50592/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2025-08.jpg",
+    "titulo_ficha": "Se licitó el Hospital Subzonal Carlos Idaho Gesell"
+   },
+   {
+    "ficha": "2026-3",
+    "año": 2026,
+    "fase": "avance",
+    "participantes": "Provincia de Buenos Aires",
+    "fuente": "https://www.gesell.gob.ar/novedad/52535/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2026-03.jpg",
+    "titulo_ficha": "Avanza el Hospital Subzonal"
    }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   -618,
+   -924
   ]
  },
  {
@@ -154,6 +214,11 @@
     "nota": "Sin ficha en la web",
     "foto": "_handoff/gustavo-hace/fotos/oncologia-2018.jpg"
    }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   -909,
+   -1508
   ]
  },
  {
@@ -174,6 +239,11 @@
     "foto": "fotos/timeline/2019-01.jpg",
     "titulo_ficha": "Inauguramos el Teatro Municipal"
    }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   685,
+   -284
   ]
  },
  {
@@ -194,6 +264,11 @@
     "foto": "_handoff/gustavo-hace/fotos/plaza139-2019.jpg",
     "titulo_ficha": "Luminarias LED y nuevos espacios públicos"
    }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   -1731,
+   2047
   ]
  },
  {
@@ -254,6 +329,11 @@
     "foto": "fotos/timeline/2020-10.jpg",
     "titulo_ficha": "Primera plaza aeróbica"
    }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   84,
+   -2126
   ]
  },
  {
@@ -293,6 +373,11 @@
     "foto": "fotos/timeline/2021-02.jpg",
     "titulo_ficha": "Ampliamos el Centro de Salud Sur"
    }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   -2071,
+   1864
   ]
  },
  {
@@ -313,6 +398,11 @@
     "foto": "fotos/timeline/2021-03.jpg",
     "titulo_ficha": "Abrimos el Centro de Salud Oeste"
    }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   -1507,
+   -220
   ]
  },
  {
@@ -333,6 +423,11 @@
     "foto": "fotos/timeline/2021-11.jpg",
     "titulo_ficha": "Nueva Casa de la Cultura"
    }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   -1317,
+   2594
   ]
  },
  {
@@ -361,7 +456,22 @@
     "nota": "Ampliación. Faltan participantes",
     "foto": "fotos/timeline/2021-10.jpg",
     "titulo_ficha": "Ampliamos la Escuela Técnica"
+   },
+   {
+    "ficha": "2022-3",
+    "año": 2022,
+    "fase": "terminada",
+    "participantes": "Municipio y Provincia de Buenos Aires",
+    "fuente": "https://www.gesell.gob.ar/novedad/42392/x.html",
+    "nota": "Tres aulas taller",
+    "foto": "fotos/timeline/2022-03.jpg",
+    "titulo_ficha": "Ampliamos la Escuela Técnica"
    }
+  ],
+  "xy_origen": "cerca (89 m)",
+  "xy": [
+   -1924,
+   1989
   ]
  },
  {
@@ -421,6 +531,16 @@
     "nota": "La Carmencita, 16 km de red con ENOHSA",
     "foto": "_handoff/gustavo-hace/fotos/cloacas-carmencita-2021.jpg",
     "titulo_ficha": "Cloacas: del 67% al 93% de la ciudad"
+   },
+   {
+    "ficha": "2026-8",
+    "año": 2026,
+    "fase": "terminada",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/52134/x.html",
+    "nota": "Paseo 106 y Avenida 23",
+    "foto": "fotos/timeline/2026-08.jpg",
+    "titulo_ficha": "Más cloacas en La Carmencita"
    }
   ]
  },
@@ -502,6 +622,11 @@
     "foto": "_handoff/gustavo-hace/fotos/aeropuerto-pista-2018.jpg",
     "titulo_ficha": "Villa Gesell recupera los vuelos comerciales"
    }
+  ],
+  "xy_origen": "punto de OpenStreetMap",
+  "xy": [
+   -3748,
+   -3184
   ]
  },
  {
@@ -531,7 +656,12 @@
     "nota": "Reasfaltado de Av. Buenos Aires al Paseo 152. Sin ficha en la web",
     "foto": "_handoff/gustavo-hace/fotos/avenida3-2021.jpg"
    }
-  ]
+  ],
+  "xy": [
+   321,
+   234
+  ],
+  "xy_origen": "sobre avenida 3"
  },
  {
   "id": "sendero",
@@ -549,6 +679,764 @@
     "fuente": "https://www.gesell.gob.ar/novedad/38470/avance-en-las-obras-de-embellecimiento-en-las-localidades-del-sur.html",
     "nota": "Año 2020. Sin ficha propia en la línea de tiempo. El circuito de 800 m es de Mar de las Pampas. La nota tiene 6 fotos",
     "foto": null
+   }
+  ]
+ },
+ {
+  "id": "accesossur",
+  "nombre": "Accesos a Mar Azul y Mar de las Pampas",
+  "lugar": "Localidades del sur",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "orientativa",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2022-1",
+    "año": 2022,
+    "fase": "inauguracion",
+    "participantes": "Nación (Vialidad Nacional) y Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/42634/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2022-01.jpg",
+    "titulo_ficha": "Accesos pavimentados a Mar Azul y Mar de las Pampas"
+   }
+  ],
+  "xy": [
+   -5737,
+   5368
+  ],
+  "xy_origen": "sobre acceso a mar de las pampas"
+ },
+ {
+  "id": "zoonosis",
+  "nombre": "Sede de Zoonosis",
+  "lugar": "Avenida 24 y Paseo 112",
+  "paseo": 112,
+  "avenida": 24,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2022-2",
+    "año": 2022,
+    "fase": "inauguracion",
+    "participantes": "Provincia de Buenos Aires y Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/42390/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2022-02.jpg",
+    "titulo_ficha": "Nueva sede de Zoonosis"
+   }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   -856,
+   -591
+  ]
+ },
+ {
+  "id": "paseo104",
+  "nombre": "Asfalto del Paseo 104",
+  "lugar": "Entre Boulevard y Circunvalación",
+  "paseo": 104,
+  "avenida": 18,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2022-9",
+    "año": 2022,
+    "fase": "terminada",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/43191/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2022-09.jpg",
+    "titulo_ficha": "Asfalto en el Paseo 104"
+   }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   -255,
+   -1727
+  ]
+ },
+ {
+  "id": "pinar",
+  "nombre": "Acceso al Pinar del Norte",
+  "lugar": "Avenida Buenos Aires y calle 301",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2022-10",
+    "año": 2022,
+    "fase": "terminada",
+    "participantes": "Municipio y Nación (Argentina Hace)",
+    "fuente": "https://www.gesell.gob.ar/novedad/42664/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2022-10.jpg",
+    "titulo_ficha": "Nuevo acceso al Pinar del Norte"
+   }
+  ],
+  "xy": [
+   1442,
+   -832
+  ],
+  "xy_origen": "cerca (124 m)"
+ },
+ {
+  "id": "aguasur",
+  "nombre": "Agua corriente para el sur",
+  "lugar": "Mar de las Pampas, Las Gaviotas y Mar Azul",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "orientativa",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2022-11",
+    "año": 2022,
+    "fase": "inicio",
+    "participantes": "Municipio y Provincia de Buenos Aires",
+    "fuente": "https://www.gesell.gob.ar/novedad/43021/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2022-11.jpg",
+    "titulo_ficha": "Agua corriente para las localidades del sur"
+   }
+  ]
+ },
+ {
+  "id": "hockey",
+  "nombre": "Cancha municipal de hockey",
+  "lugar": "Paseo 107 y Avenida 27",
+  "paseo": 107,
+  "avenida": 27,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2023-1",
+    "año": 2023,
+    "fase": "inauguracion",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/45334/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2023-01.jpg",
+    "titulo_ficha": "Cancha municipal de hockey"
+   },
+   {
+    "ficha": "2025-9",
+    "año": 2025,
+    "fase": "inauguracion",
+    "participantes": null,
+    "fuente": "https://www.gesell.gob.ar/novedad/50355/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2025-09.jpg",
+    "titulo_ficha": "La cancha de hockey, completa"
+   }
+  ],
+  "xy": [
+   -982,
+   -1334
+  ],
+  "xy_origen": "estimada"
+ },
+ {
+  "id": "circunsur",
+  "nombre": "Circunvalación hasta Mar Azul",
+  "lugar": "Del Paseo 139 a Mar Azul",
+  "paseo": null,
+  "avenida": 22,
+  "ubicacion": "orientativa",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2023-4",
+    "año": 2023,
+    "fase": "avance",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/45613/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2023-04.jpg",
+    "titulo_ficha": "Circunvalación llega a Mar Azul"
+   }
+  ]
+ },
+ {
+  "id": "accesonorte",
+  "nombre": "Doble vía del Acceso Norte",
+  "lugar": "Acceso Norte",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2023-5",
+    "año": 2023,
+    "fase": "inauguracion",
+    "participantes": null,
+    "fuente": "https://www.gesell.gob.ar/novedad/45772/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2023-05.jpg",
+    "titulo_ficha": "Doble vía en el Acceso Norte"
+   }
+  ],
+  "xy": [
+   911,
+   -2542
+  ],
+  "xy_origen": "sobre acceso norte"
+ },
+ {
+  "id": "americas",
+  "nombre": "Plaza de las Américas",
+  "lugar": "Avenida 3 entre paseos 132 y 133",
+  "paseo": 132.5,
+  "avenida": 3,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2023-6",
+    "año": 2023,
+    "fase": "terminada",
+    "participantes": "Municipio y Provincia de Buenos Aires",
+    "fuente": "https://www.gesell.gob.ar/novedad/43344/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2023-06.jpg",
+    "titulo_ficha": "La nueva Plaza de las Américas"
+   }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   -919,
+   2090
+  ]
+ },
+ {
+  "id": "viviendascarmencita",
+  "nombre": "Viviendas La Carmencita",
+  "lugar": "Paseo 108 y Avenida 29",
+  "paseo": 108,
+  "avenida": 29,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2023-7",
+    "año": 2023,
+    "fase": "avance",
+    "participantes": null,
+    "fuente": "https://www.gesell.gob.ar/novedad/44753/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2023-07.jpg",
+    "titulo_ficha": "Las primeras 22 casas de La Carmencita"
+   }
+  ],
+  "xy": [
+   -1208,
+   -1237
+  ],
+  "xy_origen": "estimada"
+ },
+ {
+  "id": "medano",
+  "nombre": "Recuperación del médano",
+  "lugar": "4500 metros de playa",
+  "paseo": null,
+  "avenida": 0,
+  "ubicacion": "orientativa",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2023-9",
+    "año": 2023,
+    "fase": "avance",
+    "participantes": "Municipio, Provincia de Buenos Aires y Universidad Nacional de Mar del Plata",
+    "fuente": "https://www.gesell.gob.ar/novedad/45693/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2023-09.jpg",
+    "titulo_ficha": "Protección costera"
+   }
+  ]
+ },
+ {
+  "id": "capsmarazul",
+  "nombre": "Centro de Salud de Mar Azul",
+  "lugar": "Mar Azul",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "orientativa",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2023-11",
+    "año": 2023,
+    "fase": "inicio",
+    "participantes": null,
+    "fuente": "https://www.gesell.gob.ar/novedad/45187/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2023-11.jpg",
+    "titulo_ficha": "Empezó la ampliación del Centro de Salud de Mar Azul"
+   }
+  ],
+  "xy_origen": "punto de OpenStreetMap",
+  "xy": [
+   -5313,
+   9529
+  ]
+ },
+ {
+  "id": "depuradora",
+  "nombre": "Planta depuradora",
+  "lugar": "Predio de ABSA",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "orientativa",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2023-12",
+    "año": 2023,
+    "fase": "inicio",
+    "participantes": "Nación (ENOHSA) con financiamiento del BID",
+    "fuente": "https://www.gesell.gob.ar/novedad/45968/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2023-12.jpg",
+    "titulo_ficha": "Arrancó la ampliación de la planta depuradora"
+   },
+   {
+    "ficha": "2024-9",
+    "año": 2024,
+    "fase": "paralizada",
+    "participantes": "Nación (ENOHSA) con financiamiento del BID",
+    "fuente": "https://www.gesell.gob.ar/novedad/48415/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2024-09.jpg",
+    "titulo_ficha": "La planta depuradora: la obra que Nación frenó"
+   }
+  ]
+ },
+ {
+  "id": "saludcarmencita",
+  "nombre": "Centro de Salud La Carmencita",
+  "lugar": "Paseo 103 y Avenida 27",
+  "paseo": 103,
+  "avenida": 27,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2024-1",
+    "año": 2024,
+    "fase": "inauguracion",
+    "participantes": "Provincia de Buenos Aires y Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/47979/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2024-01.jpg",
+    "titulo_ficha": "Centro de Salud La Carmencita"
+   }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   -932,
+   -1889
+  ]
+ },
+ {
+  "id": "casaprovincia",
+  "nombre": "Casa de la Provincia",
+  "lugar": "Boulevard entre paseos 137 y 139",
+  "paseo": 138,
+  "avenida": 14,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2024-2",
+    "año": 2024,
+    "fase": "inauguracion",
+    "participantes": "Provincia de Buenos Aires y Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/47316/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2024-02.jpg",
+    "titulo_ficha": "Casa de la Provincia"
+   }
+  ],
+  "xy": [
+   -1928,
+   1866
+  ],
+  "xy_origen": "estimada"
+ },
+ {
+  "id": "infancias",
+  "nombre": "Casa de las Infancias",
+  "lugar": "Avenida 14 y Paseo 115",
+  "paseo": 115,
+  "avenida": 14,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2024-3",
+    "año": 2024,
+    "fase": "inauguracion",
+    "participantes": "Provincia de Buenos Aires y Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/46801/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2024-03.jpg",
+    "titulo_ficha": "Nueva sede de la Casa de las Infancias"
+   }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   -600,
+   88
+  ]
+ },
+ {
+  "id": "especial501",
+  "nombre": "Escuela Especial 501",
+  "lugar": "Dirección a confirmar",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "a confirmar",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2024-4",
+    "año": 2024,
+    "fase": "terminada",
+    "participantes": null,
+    "fuente": "https://www.gesell.gob.ar/novedad/46557/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2024-04.jpg",
+    "titulo_ficha": "Terminó la obra de la Escuela Especial N° 501"
+   }
+  ],
+  "xy_origen": "punto de OpenStreetMap",
+  "xy": [
+   -1599,
+   1441
+  ]
+ },
+ {
+  "id": "foecyt",
+  "nombre": "Barrio Ex Foecyt, 102 viviendas",
+  "lugar": "Paseo 122 y Avenida 14",
+  "paseo": 122,
+  "avenida": 14,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2022-6",
+    "año": 2022,
+    "fase": "convenio",
+    "participantes": "Provincia de Buenos Aires y Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/42367/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2022-06.jpg",
+    "titulo_ficha": "Reactivamos 184 viviendas paralizadas"
+   },
+   {
+    "ficha": "2024-5",
+    "año": 2024,
+    "fase": "avance",
+    "participantes": "Provincia de Buenos Aires y Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/46800/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2024-05.jpg",
+    "titulo_ficha": "24 viviendas más en el barrio Ex Foecyt"
+   },
+   {
+    "ficha": "2025-5",
+    "año": 2025,
+    "fase": "terminada",
+    "participantes": "Provincia de Buenos Aires y Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/49126/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2025-05.jpg",
+    "titulo_ficha": "Completamos las 102 casas del Ex Foecyt"
+   }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   -924,
+   650
+  ]
+ },
+ {
+  "id": "monitoreo",
+  "nombre": "Centro de Monitoreo del sur",
+  "lugar": "Mar de las Pampas",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "orientativa",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2024-7",
+    "año": 2024,
+    "fase": "inauguracion",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/48720/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2024-07.jpg",
+    "titulo_ficha": "Centro de Monitoreo en Mar de las Pampas"
+   }
+  ],
+  "xy_origen": "punto de OpenStreetMap",
+  "xy": [
+   -3996,
+   7090
+  ]
+ },
+ {
+  "id": "avenida6",
+  "nombre": "Asfalto de la Avenida 6",
+  "lugar": "Entre paseos 137 y 139",
+  "paseo": 138,
+  "avenida": 6,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2024-10",
+    "año": 2024,
+    "fase": "terminada",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/48340/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2024-10.jpg",
+    "titulo_ficha": "Asfalto en la Avenida 6"
+   }
+  ],
+  "xy_origen": "cerca (183 m)",
+  "xy": [
+   -1381,
+   2305
+  ]
+ },
+ {
+  "id": "universitario",
+  "nombre": "Centro Universitario",
+  "lugar": "Acceso Sur",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "orientativa",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2025-1",
+    "año": 2025,
+    "fase": "inauguracion",
+    "participantes": "Provincia de Buenos Aires y Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/49336/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2025-01.jpg",
+    "titulo_ficha": "Centro Universitario"
+   }
+  ],
+  "xy": [
+   -3022,
+   1839
+  ],
+  "xy_origen": "sobre acceso sur"
+ },
+ {
+  "id": "autovia",
+  "nombre": "Autovía 11",
+  "lugar": "Del Acceso Norte a Mar Azul",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2025-3",
+    "año": 2025,
+    "fase": "inauguracion",
+    "participantes": "Provincia de Buenos Aires",
+    "fuente": "https://www.gesell.gob.ar/novedad/49339/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2025-03.jpg",
+    "titulo_ficha": "La autovía llega a Villa Gesell"
+   },
+   {
+    "ficha": "2026-4",
+    "año": 2026,
+    "fase": "inauguracion",
+    "participantes": "Provincia de Buenos Aires",
+    "fuente": "https://www.gesell.gob.ar/novedad/52605/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2026-04.jpg",
+    "titulo_ficha": "Autovía 11 hasta Mar Chiquita"
+   }
+  ],
+  "xy": [
+   1064,
+   -6561
+  ],
+  "xy_origen": "sobre ruta provincial 11"
+ },
+ {
+  "id": "lotes",
+  "nombre": "Lotes con Servicios",
+  "lugar": "Pinares del Oeste y Mar Azul",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "orientativa",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2025-4",
+    "año": 2025,
+    "fase": "avance",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/50966/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2025-04.jpg",
+    "titulo_ficha": "650 Lotes con Servicios"
+   }
+  ]
+ },
+ {
+  "id": "comunitario",
+  "nombre": "Centro Comunitario La Carmencita",
+  "lugar": "Paseo 103 y Avenida 30",
+  "paseo": 103,
+  "avenida": 30,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2025-6",
+    "año": 2025,
+    "fase": "inauguracion",
+    "participantes": "Provincia de Buenos Aires y Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/49337/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2025-06.jpg",
+    "titulo_ficha": "Centro Comunitario La Carmencita"
+   }
+  ]
+ },
+ {
+  "id": "illia",
+  "nombre": "Hospital Municipal Arturo Illia",
+  "lugar": "Dirección a confirmar",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "a confirmar",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2025-7",
+    "año": 2025,
+    "fase": "avance",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/49164/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2025-07.jpg",
+    "titulo_ficha": "El Hospital Illia, en obra"
+   },
+   {
+    "ficha": "2026-1",
+    "año": 2026,
+    "fase": "inauguracion",
+    "participantes": "Municipio y Provincia de Buenos Aires",
+    "fuente": "https://www.gesell.gob.ar/novedad/52593/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2026-01.jpg",
+    "titulo_ficha": "Ampliamos el Hospital Arturo Illia"
+   }
+  ],
+  "xy_origen": "punto de OpenStreetMap",
+  "xy": [
+   -783,
+   850
+  ]
+ },
+ {
+  "id": "parqueambiental",
+  "nombre": "Parque Ambiental y Vivero",
+  "lugar": "Avenida 31 y Paseo 103 bis",
+  "paseo": 103.5,
+  "avenida": 31,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2025-11",
+    "año": 2025,
+    "fase": "avance",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/48969/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2025-11.jpg",
+    "titulo_ficha": "El Vivero, en el Parque Ambiental"
+   },
+   {
+    "ficha": "2026-10",
+    "año": 2026,
+    "fase": "avance",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/51279/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2026-10.jpg",
+    "titulo_ficha": "El Parque Ambiental toma forma"
+   }
+  ]
+ },
+ {
+  "id": "secundaria5",
+  "nombre": "Secundaria 5 Mariana Horowitz",
+  "lugar": "Avenida 5 y Paseo 102",
+  "paseo": 102,
+  "avenida": 5,
+  "ubicacion": "exacta",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2026-2",
+    "año": 2026,
+    "fase": "inauguracion",
+    "participantes": "Provincia de Buenos Aires con Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/51494/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2026-02.jpg",
+    "titulo_ficha": "Edificio propio para la Secundaria N° 5"
+   }
+  ],
+  "xy_origen": "esquina",
+  "xy": [
+   918,
+   -1139
+  ]
+ },
+ {
+  "id": "plazamarazul",
+  "nombre": "Plaza de Mar Azul",
+  "lugar": "Mar Azul",
+  "paseo": null,
+  "avenida": null,
+  "ubicacion": "orientativa",
+  "lote": "2022-2026",
+  "hitos": [
+   {
+    "ficha": "2026-9",
+    "año": 2026,
+    "fase": "terminada",
+    "participantes": "Municipio",
+    "fuente": "https://www.gesell.gob.ar/novedad/51442/x.html",
+    "nota": null,
+    "foto": "fotos/timeline/2026-09.jpg",
+    "titulo_ficha": "Renovamos la Plaza de Mar Azul"
    }
   ]
  }
