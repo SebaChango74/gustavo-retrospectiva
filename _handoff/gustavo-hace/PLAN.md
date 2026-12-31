@@ -63,3 +63,6 @@ presupuesto chico». Plan completo: https://claude.ai/artifact/JYbrcdrWVNbj8xS2C
   ficticios y sin nombres propios. Fuentes del presupuesto: notas 52417, 52491, 51598, 51686.
 - **No marcar** las viviendas de policías (2024-6), además de Casa Abierta y Casa de Abrigo.
 - **Segunda etapa:** mandato largo, elecciones, varios teléfonos.
+- **12 años (la persona, 31/12/2026):** la gestión de Gustavo va de 2014 a 2026 y tiene que
+  verse. El juego abre con el mapa sumando obras año por año; la partida arranca en 2027 y sus
+  ocho trimestres son imaginarios. Los «48 meses» son de MuniSim: no usarlos en el nuestro.
